@@ -1,7 +1,15 @@
 {
- "cash": 10000,
- "units": {},
- "entries": {},
+ "cash": 7992.794800000001,
+ "units": {
+  "ETHCAD": 0.8851946764392159
+ },
+ "entries": {
+  "ETHCAD": {
+   "price": 2261.6493899999996,
+   "ts": "2026-12-19 06:00:00+00:00",
+   "equity": 10000
+  }
+ },
  "risk": {
   "XBTCAD": {
    "peak_equity": 10000,
@@ -44,12 +52,15 @@
    "reason": "no variant passed validation (27 tested)"
   },
   "ETHCAD": {
-   "strategy": "cash",
-   "params": {},
-   "val_sharpe": 0.0,
-   "val_return": 0.0,
-   "val_max_drawdown": 0.0,
-   "reason": "no variant passed validation (27 tested)"
+   "strategy": "breakout",
+   "params": {
+    "lookback": 55,
+    "exit_lookback": 20
+   },
+   "val_sharpe": 2.5968615176062397,
+   "val_return": 0.0077084709439547705,
+   "val_max_drawdown": 0.014235911058385398,
+   "reason": "passed validation; 67% of breakout grid positive; 18 variants tested so far"
   },
   "SOLCAD": {
    "strategy": "cash",
@@ -61,14 +72,14 @@
   }
  },
  "last_bar": {
-  "XBTCAD": "2026-12-19 01:00:00+00:00",
-  "ETHCAD": "2026-12-19 01:00:00+00:00",
-  "SOLCAD": "2026-12-19 01:00:00+00:00"
+  "XBTCAD": "2026-12-19 06:00:00+00:00",
+  "ETHCAD": "2026-12-19 06:00:00+00:00",
+  "SOLCAD": "2026-12-19 06:00:00+00:00"
  },
  "bars_since_retrain": {
-  "XBTCAD": 23,
-  "ETHCAD": 23,
-  "SOLCAD": 23
+  "XBTCAD": 0,
+  "ETHCAD": 0,
+  "SOLCAD": 0
  },
  "cooldown": {},
  "multiplier": 1.0,
@@ -937,6 +948,10 @@
   {
    "ts": "2026-12-19 01:00:00+00:00",
    "equity": 10000
+  },
+  {
+   "ts": "2026-12-19 06:00:00+00:00",
+   "equity": 9992.7948
   }
  ],
  "events": [
@@ -951,6 +966,14 @@
   {
    "ts": "2026-10-17 05:00:00+00:00",
    "msg": "SOLCAD: selected cash {} (no variant passed validation (27 tested))"
+  },
+  {
+   "ts": "2026-12-19 06:00:00+00:00",
+   "msg": "ETHCAD: selected breakout {'lookback': 55, 'exit_lookback': 20} (passed validation; 67% of breakout grid positive; 18 variants tested so far)"
+  },
+  {
+   "ts": "2026-12-19 06:00:00+00:00",
+   "msg": "ETHCAD: buy 0.885195 @ 2261.65 (fee 5.21)"
   }
  ],
  "retrain_requested": {}
