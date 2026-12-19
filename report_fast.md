@@ -1,7 +1,7 @@
 # Autotrader report (PAPER, fake money)
 
-- Equity: 9992.79 (start 10000), return -0.07%
-- Max drawdown: 0.07%
+- Equity: 9988.05 (start 10000), return -0.12%
+- Max drawdown: 0.12%
 - Closed trades: 0 (wins 0)
 - Size multiplier: 1.00
 - Open positions: {'ETHCAD': 0.8851946764392159}
