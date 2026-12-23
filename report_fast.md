@@ -1,6 +1,6 @@
 # Autotrader report (PAPER, fake money)
 
-- Equity: 9932.06 (start 10000), return -0.68%
+- Equity: 9953.38 (start 10000), return -0.47%
 - Max drawdown: 0.68%
 - Closed trades: 1 (wins 0)
 - Size multiplier: 1.00
