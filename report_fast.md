@@ -1,6 +1,6 @@
 # Autotrader report (PAPER, fake money)
 
-- Equity: 9981.92 (start 10000), return -0.18%
+- Equity: 10003.38 (start 10000), return 0.03%
 - Max drawdown: 0.68%
 - Closed trades: 1 (wins 0)
 - Size multiplier: 1.00
@@ -8,7 +8,7 @@
 
 ## Selected strategies
 - XBTCAD: cash {} - no variant passed validation (27 tested)
-- ETHCAD: breakout {'lookback': 55, 'exit_lookback': 20} - passed validation; 67% of breakout grid positive; 18 variants tested so far
+- ETHCAD: breakout {'lookback': 30, 'exit_lookback': 20} - passed validation; 67% of breakout grid positive; 18 variants tested so far
 - SOLCAD: cash {} - no variant passed validation (27 tested)
 
 ## Live gate (informational; live is not wired in this entry point)
@@ -23,3 +23,4 @@
 - 2026-12-19 06:00:00+00:00: ETHCAD: buy 0.885195 @ 2261.65 (fee 5.21)
 - 2026-12-20 05:00:00+00:00: ETHCAD: sell 0.885195 @ 2227.20 (fee 5.13)
 - 2026-12-23 01:00:00+00:00: ETHCAD: buy 0.911257 @ 2188.00 (fee 5.18)
+- 2026-12-25 02:00:00+00:00: ETHCAD: selected breakout {'lookback': 30, 'exit_lookback': 20} (passed validation; 67% of breakout grid positive; 18 variants tested so far)

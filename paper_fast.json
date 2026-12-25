@@ -13,33 +13,33 @@
  "risk": {
   "XBTCAD": {
    "peak_equity": 10028.62680122034,
-   "day_start_equity": 9962.597108019356,
+   "day_start_equity": 10003.375865551016,
    "entry_price": null,
    "halted_for_day": false,
    "halted_until_reset": false,
    "stopped_out": false,
    "halt_reason": "",
-   "current_day": "2026-12-24"
+   "current_day": "2026-12-25"
   },
   "ETHCAD": {
    "peak_equity": 10028.62680122034,
-   "day_start_equity": 9962.597108019356,
+   "day_start_equity": 10003.375865551016,
    "entry_price": 2184.24,
    "halted_for_day": false,
    "halted_until_reset": false,
    "stopped_out": false,
    "halt_reason": "",
-   "current_day": "2026-12-24"
+   "current_day": "2026-12-25"
   },
   "SOLCAD": {
    "peak_equity": 10028.62680122034,
-   "day_start_equity": 9962.597108019356,
+   "day_start_equity": 10003.375865551016,
    "entry_price": null,
    "halted_for_day": false,
    "halted_until_reset": false,
    "stopped_out": false,
    "halt_reason": "",
-   "current_day": "2026-12-24"
+   "current_day": "2026-12-25"
   }
  },
  "selection": {
@@ -54,12 +54,12 @@
   "ETHCAD": {
    "strategy": "breakout",
    "params": {
-    "lookback": 55,
+    "lookback": 30,
     "exit_lookback": 20
    },
-   "val_sharpe": 2.5968615176062397,
-   "val_return": 0.0077084709439547705,
-   "val_max_drawdown": 0.014235911058385398,
+   "val_sharpe": 4.481956075205145,
+   "val_return": 0.014897972968296758,
+   "val_max_drawdown": 0.011338024444590311,
    "reason": "passed validation; 67% of breakout grid positive; 18 variants tested so far"
   },
   "SOLCAD": {
@@ -72,14 +72,14 @@
   }
  },
  "last_bar": {
-  "XBTCAD": "2026-12-24 21:00:00+00:00",
-  "ETHCAD": "2026-12-24 21:00:00+00:00",
-  "SOLCAD": "2026-12-24 21:00:00+00:00"
+  "XBTCAD": "2026-12-25 02:00:00+00:00",
+  "ETHCAD": "2026-12-25 02:00:00+00:00",
+  "SOLCAD": "2026-12-25 02:00:00+00:00"
  },
  "bars_since_retrain": {
-  "XBTCAD": 23,
-  "ETHCAD": 23,
-  "SOLCAD": 23
+  "XBTCAD": 0,
+  "ETHCAD": 0,
+  "SOLCAD": 0
  },
  "cooldown": {},
  "multiplier": 1.0,
@@ -1055,6 +1055,10 @@
   {
    "ts": "2026-12-24 21:00:00+00:00",
    "equity": 9981.924872203635
+  },
+  {
+   "ts": "2026-12-25 02:00:00+00:00",
+   "equity": 10003.375865551016
   }
  ],
  "events": [
@@ -1085,6 +1089,10 @@
   {
    "ts": "2026-12-23 01:00:00+00:00",
    "msg": "ETHCAD: buy 0.911257 @ 2188.00 (fee 5.18)"
+  },
+  {
+   "ts": "2026-12-25 02:00:00+00:00",
+   "msg": "ETHCAD: selected breakout {'lookback': 30, 'exit_lookback': 20} (passed validation; 67% of breakout grid positive; 18 variants tested so far)"
   }
  ],
  "retrain_requested": {}
