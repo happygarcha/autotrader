@@ -24,7 +24,7 @@
   "ETHCAD": {
    "peak_equity": 10049.002511128896,
    "day_start_equity": 10001.764043128753,
-   "entry_price": null,
+   "entry_price": 2305.05,
    "halted_for_day": false,
    "halted_until_reset": false,
    "stopped_out": false,
@@ -72,14 +72,14 @@
   }
  },
  "last_bar": {
-  "XBTCAD": "2026-12-27 13:00:00+00:00",
-  "ETHCAD": "2026-12-27 13:00:00+00:00",
-  "SOLCAD": "2026-12-27 13:00:00+00:00"
+  "XBTCAD": "2026-12-27 18:00:00+00:00",
+  "ETHCAD": "2026-12-27 18:00:00+00:00",
+  "SOLCAD": "2026-12-27 18:00:00+00:00"
  },
  "bars_since_retrain": {
-  "XBTCAD": 10,
-  "ETHCAD": 10,
-  "SOLCAD": 10
+  "XBTCAD": 11,
+  "ETHCAD": 11,
+  "SOLCAD": 11
  },
  "cooldown": {},
  "multiplier": 1.0,
@@ -1109,6 +1109,10 @@
   {
    "ts": "2026-12-27 13:00:00+00:00",
    "equity": 9994.557572100397
+  },
+  {
+   "ts": "2026-12-27 18:00:00+00:00",
+   "equity": 10023.325567535072
   }
  ],
  "events": [
