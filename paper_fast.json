@@ -1,15 +1,7 @@
 {
- "cash": 7955.800082890042,
- "units": {
-  "ETHCAD": 0.8884032931799221
- },
- "entries": {
-  "ETHCAD": {
-   "price": 2243.0508099999997,
-   "ts": "2026-12-29 08:00:00+00:00",
-   "equity": 9953.714916952506
-  }
- },
+ "cash": 9918.366744955247,
+ "units": {},
+ "entries": {},
  "risk": {
   "XBTCAD": {
    "peak_equity": 10049.002511128896,
@@ -24,7 +16,7 @@
   "ETHCAD": {
    "peak_equity": 10049.002511128896,
    "day_start_equity": 9953.714916952506,
-   "entry_price": null,
+   "entry_price": 2217.07,
    "halted_for_day": false,
    "halted_until_reset": false,
    "stopped_out": false,
@@ -72,17 +64,17 @@
   }
  },
  "last_bar": {
-  "XBTCAD": "2026-12-29 08:00:00+00:00",
-  "ETHCAD": "2026-12-29 08:00:00+00:00",
-  "SOLCAD": "2026-12-29 08:00:00+00:00"
+  "XBTCAD": "2026-12-29 16:00:00+00:00",
+  "ETHCAD": "2026-12-29 16:00:00+00:00",
+  "SOLCAD": "2026-12-29 16:00:00+00:00"
  },
  "bars_since_retrain": {
-  "XBTCAD": 16,
-  "ETHCAD": 16,
-  "SOLCAD": 16
+  "XBTCAD": 17,
+  "ETHCAD": 17,
+  "SOLCAD": 17
  },
  "cooldown": {},
- "multiplier": 1.0,
+ "multiplier": 0.5,
  "trades": [
   {
    "symbol": "ETHCAD",
@@ -112,6 +104,16 @@
    "bars_held": 16,
    "entry_price": 2274.6423699999996,
    "exit_price": 2231.77599,
+   "reason": "signal"
+  },
+  {
+   "symbol": "ETHCAD",
+   "entry": "2026-12-29 08:00:00+00:00",
+   "exit": "2026-12-29 16:00:00+00:00",
+   "ret": -0.012571217680084401,
+   "bars_held": 8,
+   "entry_price": 2243.0508099999997,
+   "exit_price": 2214.85293,
    "reason": "signal"
   }
  ],
@@ -1143,6 +1145,10 @@
   {
    "ts": "2026-12-29 08:00:00+00:00",
    "equity": 9946.543066280543
+  },
+  {
+   "ts": "2026-12-29 16:00:00+00:00",
+   "equity": 9918.366744955247
   }
  ],
  "events": [
@@ -1193,6 +1199,14 @@
   {
    "ts": "2026-12-29 08:00:00+00:00",
    "msg": "ETHCAD: buy 0.888403 @ 2243.05 (fee 5.18)"
+  },
+  {
+   "ts": "2026-12-29 16:00:00+00:00",
+   "msg": "ETHCAD: lesson: 2 losses in a row: position size multiplier -> 0.50"
+  },
+  {
+   "ts": "2026-12-29 16:00:00+00:00",
+   "msg": "ETHCAD: sell 0.888403 @ 2214.85 (fee 5.12)"
   }
  ],
  "retrain_requested": {}
