@@ -1,10 +1,10 @@
 # Autotrader report (PAPER, fake money)
 
-- Equity: 9918.37 (start 10000), return -0.82%
-- Max drawdown: 1.30%
+- Equity: 9914.79 (start 10000), return -0.85%
+- Max drawdown: 1.34%
 - Closed trades: 4 (wins 1)
 - Size multiplier: 0.50
-- Open positions: none
+- Open positions: {'ETHCAD': 0.43328484629201947}
 
 ## Selected strategies
 - XBTCAD: cash {} - no variant passed validation (27 tested)
@@ -30,3 +30,4 @@
 - 2026-12-29 08:00:00+00:00: ETHCAD: buy 0.888403 @ 2243.05 (fee 5.18)
 - 2026-12-29 16:00:00+00:00: ETHCAD: lesson: 2 losses in a row: position size multiplier -> 0.50
 - 2026-12-29 16:00:00+00:00: ETHCAD: sell 0.888403 @ 2214.85 (fee 5.12)
+- 2026-12-30 14:00:00+00:00: ETHCAD: buy 0.433285 @ 2291.40 (fee 2.58)
