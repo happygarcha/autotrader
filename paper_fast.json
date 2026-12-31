@@ -1,15 +1,7 @@
 {
- "cash": 8922.956879656185,
- "units": {
-  "ETHCAD": 0.43328484629201947
- },
- "entries": {
-  "ETHCAD": {
-   "price": 2291.39911,
-   "ts": "2026-12-30 14:00:00+00:00",
-   "equity": 9918.366744955247
-  }
- },
+ "cash": 9907.8364706419,
+ "units": {},
+ "entries": {},
  "risk": {
   "XBTCAD": {
    "peak_equity": 10049.002511128896,
@@ -52,15 +44,12 @@
    "reason": "no variant passed validation (27 tested)"
   },
   "ETHCAD": {
-   "strategy": "breakout",
-   "params": {
-    "lookback": 30,
-    "exit_lookback": 20
-   },
-   "val_sharpe": 4.481956075205145,
-   "val_return": 0.014897972968296758,
-   "val_max_drawdown": 0.011338024444590311,
-   "reason": "passed validation; 67% of breakout grid positive; 18 variants tested so far"
+   "strategy": "cash",
+   "params": {},
+   "val_sharpe": 0.0,
+   "val_return": 0.0,
+   "val_max_drawdown": 0.0,
+   "reason": "no variant passed validation (27 tested)"
   },
   "SOLCAD": {
    "strategy": "cash",
@@ -72,17 +61,17 @@
   }
  },
  "last_bar": {
-  "XBTCAD": "2026-12-31 09:00:00+00:00",
-  "ETHCAD": "2026-12-31 09:00:00+00:00",
-  "SOLCAD": "2026-12-31 09:00:00+00:00"
+  "XBTCAD": "2026-12-31 17:00:00+00:00",
+  "ETHCAD": "2026-12-31 17:00:00+00:00",
+  "SOLCAD": "2026-12-31 17:00:00+00:00"
  },
  "bars_since_retrain": {
-  "XBTCAD": 23,
-  "ETHCAD": 23,
-  "SOLCAD": 23
+  "XBTCAD": 0,
+  "ETHCAD": 0,
+  "SOLCAD": 0
  },
  "cooldown": {},
- "multiplier": 0.5,
+ "multiplier": 0.25,
  "trades": [
   {
    "symbol": "ETHCAD",
@@ -122,6 +111,16 @@
    "bars_held": 8,
    "entry_price": 2243.0508099999997,
    "exit_price": 2214.85293,
+   "reason": "signal"
+  },
+  {
+   "symbol": "ETHCAD",
+   "entry": "2026-12-30 14:00:00+00:00",
+   "exit": "2026-12-31 17:00:00+00:00",
+   "ret": -0.0054204306643026445,
+   "bars_held": 27,
+   "entry_price": 2291.39911,
+   "exit_price": 2278.97874,
    "reason": "signal"
   }
  ],
@@ -1181,6 +1180,10 @@
   {
    "ts": "2026-12-31 09:00:00+00:00",
    "equity": 9944.165933881846
+  },
+  {
+   "ts": "2026-12-31 17:00:00+00:00",
+   "equity": 9907.8364706419
   }
  ],
  "events": [
@@ -1243,6 +1246,18 @@
   {
    "ts": "2026-12-30 14:00:00+00:00",
    "msg": "ETHCAD: buy 0.433285 @ 2291.40 (fee 2.58)"
+  },
+  {
+   "ts": "2026-12-31 17:00:00+00:00",
+   "msg": "ETHCAD: selected cash {} (no variant passed validation (27 tested))"
+  },
+  {
+   "ts": "2026-12-31 17:00:00+00:00",
+   "msg": "ETHCAD: lesson: 3 losses in a row: position size multiplier -> 0.25"
+  },
+  {
+   "ts": "2026-12-31 17:00:00+00:00",
+   "msg": "ETHCAD: sell 0.433285 @ 2278.98 (fee 2.57)"
   }
  ],
  "retrain_requested": {}
