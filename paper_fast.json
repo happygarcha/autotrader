@@ -13,33 +13,33 @@
  "risk": {
   "XBTCAD": {
    "peak_equity": 10049.002511128896,
-   "day_start_equity": 9918.366744955247,
+   "day_start_equity": 9945.509116905352,
    "entry_price": null,
    "halted_for_day": false,
    "halted_until_reset": false,
    "stopped_out": false,
    "halt_reason": "",
-   "current_day": "2026-12-30"
+   "current_day": "2026-12-31"
   },
   "ETHCAD": {
    "peak_equity": 10049.002511128896,
-   "day_start_equity": 9918.366744955247,
+   "day_start_equity": 9945.509116905352,
    "entry_price": 2247.84,
    "halted_for_day": false,
    "halted_until_reset": false,
    "stopped_out": false,
    "halt_reason": "",
-   "current_day": "2026-12-30"
+   "current_day": "2026-12-31"
   },
   "SOLCAD": {
    "peak_equity": 10049.002511128896,
-   "day_start_equity": 9918.366744955247,
+   "day_start_equity": 9945.509116905352,
    "entry_price": null,
    "halted_for_day": false,
    "halted_until_reset": false,
    "stopped_out": false,
    "halt_reason": "",
-   "current_day": "2026-12-30"
+   "current_day": "2026-12-31"
   }
  },
  "selection": {
@@ -72,14 +72,14 @@
   }
  },
  "last_bar": {
-  "XBTCAD": "2026-12-30 20:00:00+00:00",
-  "ETHCAD": "2026-12-30 20:00:00+00:00",
-  "SOLCAD": "2026-12-30 20:00:00+00:00"
+  "XBTCAD": "2026-12-31 01:00:00+00:00",
+  "ETHCAD": "2026-12-31 01:00:00+00:00",
+  "SOLCAD": "2026-12-31 01:00:00+00:00"
  },
  "bars_since_retrain": {
-  "XBTCAD": 21,
-  "ETHCAD": 21,
-  "SOLCAD": 21
+  "XBTCAD": 22,
+  "ETHCAD": 22,
+  "SOLCAD": 22
  },
  "cooldown": {},
  "multiplier": 0.5,
@@ -1173,6 +1173,10 @@
   {
    "ts": "2026-12-30 20:00:00+00:00",
    "equity": 9896.911888545239
+  },
+  {
+   "ts": "2026-12-31 01:00:00+00:00",
+   "equity": 9945.509116905352
   }
  ],
  "events": [
