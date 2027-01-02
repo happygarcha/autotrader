@@ -11,7 +11,7 @@
    "halted_until_reset": false,
    "stopped_out": false,
    "halt_reason": "",
-   "current_day": "2027-01-01"
+   "current_day": "2027-01-02"
   },
   "ETHCAD": {
    "peak_equity": 10049.002511128896,
@@ -21,7 +21,7 @@
    "halted_until_reset": false,
    "stopped_out": false,
    "halt_reason": "",
-   "current_day": "2027-01-01"
+   "current_day": "2027-01-02"
   },
   "SOLCAD": {
    "peak_equity": 10049.002511128896,
@@ -31,7 +31,7 @@
    "halted_until_reset": false,
    "stopped_out": false,
    "halt_reason": "",
-   "current_day": "2027-01-01"
+   "current_day": "2027-01-02"
   }
  },
  "selection": {
@@ -61,14 +61,14 @@
   }
  },
  "last_bar": {
-  "XBTCAD": "2027-01-01 22:00:00+00:00",
-  "ETHCAD": "2027-01-01 22:00:00+00:00",
-  "SOLCAD": "2027-01-01 22:00:00+00:00"
+  "XBTCAD": "2027-01-02 05:00:00+00:00",
+  "ETHCAD": "2027-01-02 05:00:00+00:00",
+  "SOLCAD": "2027-01-02 05:00:00+00:00"
  },
  "bars_since_retrain": {
-  "XBTCAD": 4,
-  "ETHCAD": 4,
-  "SOLCAD": 4
+  "XBTCAD": 5,
+  "ETHCAD": 5,
+  "SOLCAD": 5
  },
  "cooldown": {},
  "multiplier": 0.25,
@@ -1199,6 +1199,10 @@
   },
   {
    "ts": "2027-01-01 22:00:00+00:00",
+   "equity": 9907.8364706419
+  },
+  {
+   "ts": "2027-01-02 05:00:00+00:00",
    "equity": 9907.8364706419
   }
  ],
